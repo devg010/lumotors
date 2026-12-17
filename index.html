@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+  <title>LU Motors | Авто из Китая под заказ и в наличии в Улан-Удэ</title>
+  <meta name="description" content="Выберите автомобиль в салоне LU Motors в Улан-Удэ или закажите из Китая. Запросите расчёт стоимости с доставкой в ваш город по России.">
+  <meta property="og:title" content="LU Motors | Автомобили из Китая с доставкой по России">
+  <meta property="og:description" content="Автосалон в Улан-Удэ. Выберите автомобиль или отправьте ссылку на объявление для расчёта.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:image" content="https://example.com/preview.jpg">
+  <meta property="og:image:alt" content="Горная дорога вдоль берега озера">
+  <link rel="icon" type="image/png" href="lu.png">
+  <link rel="preload" href="manrope-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <!-- TODO Подтвердить контакты, адрес и данные организации перед открытием доступа. -->
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"AutoDealer","name":"LU Motors","telephone":"+70000000000","url":"https://example.com/","address":{"@type":"PostalAddress","addressLocality":"Улан-Удэ","streetAddress":"[Адрес салона]","addressCountry":"RU"},"legalName":"[Юрлицо]","taxID":"[ИНН]","areaServed":"Россия","sameAs":["#","#"]}
+  </script>
+  <!-- TODO Подключить Яндекс Метрику после согласования политики и согласия. -->
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a href="#content" class="skip">К содержанию</a>
+  <header class="top">
+    <div class="wrap top-row">
+      <a href="#content" class="brand" aria-label="LU Motors, к началу страницы"><img src="lu.png" width="44" height="28" alt="">LU motors</a>
+      <button class="menu-toggle plain" type="button" aria-controls="nav" aria-expanded="false" aria-label="Меню"><span></span></button>
+      <nav id="nav" aria-label="Главное меню">
+        <a href="#catalog">Каталог</a>
+        <a href="#order">Как заказать</a>
+        <a href="#delivery">Выдачи и отзывы</a>
+        <a class="compact-only" href="#services">Спецтехника и запчасти</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="top-phone" href="tel:+70000000000">+7 000 000-00-00</a>
+      <a class="order-status" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5v4"/></svg>Статус заказа
+      </a>
+      <a class="btn primary head-quote" href="#quote">Получить расчёт</a>
+    </div>
+  </header>
+  <div class="page-scroll">
+  <main id="content">
+    <section class="hero" aria-labelledby="headline">
+      <img class="landscape" src="baikal.webp" srcset="baikal-sm.webp 992w, baikal.webp 1983w" sizes="(max-width: 760px) 720px, 100vw" width="1983" height="793" alt="" fetchpriority="high">
+      <div class="wrap hero-grid">
+        <div class="intro">
+          <h1 id="headline">Авто из Китая <br>с доставкой по&nbsp;России</h1>
+          <p>Выберите машину в&nbsp;Улан‑Удэ или закажите её из&nbsp;Маньчжурии</p>
+          <div class="actions">
+            <a class="btn dark" href="#catalog" data-stock><span class="wide">Посмотреть авто в наличии</span><span class="short">В наличии</span></a>
+            <a class="btn light outline" href="#quote"><span class="wide">Получить расчёт под заказ</span><span class="short">Под заказ</span></a>
+          </div>
+        </div>
+        <div class="quote" id="quote">
+          <div class="form-top">
+            <h2>Расчёт стоимости</h2>
+            <span id="progress" aria-live="polite">Шаг 1 из 2</span>
+          </div>
+          <div class="track" aria-hidden="true"><span></span><span></span></div>
+          <form id="request" method="post" action="/XXXXXXXX" novalidate>
+            <div class="step" id="car-step">
+              <div class="field">
+                <label for="city">Город доставки</label>
+                <div class="control">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <input name="city" id="city" type="text" enterkeyhint="next" required placeholder="Введите город" autocomplete="address-level2" maxlength="90" aria-describedby="city-error">
+                </div>
+                <p id="city-error" class="error" role="alert"></p>
+                <div class="destinations" role="group" aria-label="Быстрый выбор города">
+                  <button class="plain" type="button" data-destination="Улан-Удэ">Улан-Удэ</button>
+                  <button class="plain" type="button" data-destination="Иркутск">Иркутск</button>
+                  <button class="plain" type="button" data-destination="Москва">Москва</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="model">Модель или ссылка</label>
+                <div class="control">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 10 2-5h10l2 5m-14 0h14l2 3v5H3v-5zM5 18v2m14-2v2M3 9l2 1m16-1-2 1M6 14h2m8 0h2"/></svg>
+                  <input name="model" id="model" type="text" enterkeyhint="next" placeholder="Необязательно" autocomplete="off" maxlength="1000" aria-describedby="model-error">
+                </div>
+                <p id="model-error" class="error" role="alert"></p>
+              </div>
+              <div class="method" role="group" aria-label="Как с вами связаться">
+                <p>Как с вами связаться?</p>
+                <button class="btn primary" type="submit" id="next" data-method="phone">По телефону</button>
+                <button class="btn outline" type="submit" data-method="telegram">В Telegram</button>
+              </div>
+            </div>
+            <div class="step" hidden id="contact-step">
+              <dl class="summary">
+                <dt>Город</dt><dd></dd>
+                <dt>Авто</dt><dd></dd>
+              </dl>
+              <div class="field">
+                <label id="contact-label" for="contact">Ваш телефон</label>
+                <div class="control">
+                  <input name="contact" id="contact" type="tel" inputmode="tel" required placeholder="+7 (___) ___-__-__" maxlength="33" enterkeyhint="send" autocomplete="tel" aria-describedby="contact-error">
+                </div>
+                <p id="contact-error" class="error" role="alert"></p>
+              </div>
+            </div>
+            <div class="bot" aria-hidden="true"><label>Сайт<input name="website" tabindex="-1" autocomplete="off"></label></div>
+            <p class="error" id="send-error" role="alert"></p>
+            <div class="fallback" hidden><a href="#" data-chat>Написать в Telegram</a><a href="tel:+70000000000">Позвонить</a></div>
+            <div class="form-buttons" hidden>
+              <button type="button" class="btn outline" id="back">Назад</button>
+              <button class="btn primary" type="submit" id="submit-request">Отправить заявку</button>
+            </div>
+            <!-- TODO Заменить текст согласия и политику на утверждённые. -->
+            <p class="legal" hidden>Отправляя заявку, вы соглашаетесь на <a href="#policy">обработку персональных данных</a></p>
+          </form>
+          <div id="success" hidden>
+            <!-- TODO Согласовать срок ответа. -->
+            <h3 tabindex="-1">Заявка сохранена</h3>
+            <p>Менеджер свяжется с вами [срок ответа] и уточнит детали заказа.</p>
+            <button class="btn outline" type="button" id="again">Новый расчёт</button>
+          </div>
+          <noscript>Для расчёта включите JavaScript или <a href="#">напишите в Telegram</a></noscript>
+        </div>
+      </div>
+    </section>
+    <div class="trust">
+      <ul class="wrap">
+        <li>Автосалон в Улан-Удэ</li>
+        <li>Таможенное оформление</li>
+        <li>Отправка по России</li>
+      </ul>
+    </div>
+    <section class="wrap block" id="catalog">
+      <!-- TODO Подтвердить наличие, фото, местоположение, цену и характеристики каждой машины. -->
+      <div class="section-top"><h2>Каталог автомобилей</h2><p>Обновлено [дата]</p></div>
+      <div class="filters" role="group" aria-label="Где находится автомобиль">
+        <button type="button" data-filter="all" aria-pressed="true">Все</button>
+        <button type="button" data-filter="salon" aria-pressed="false">В салоне в Улан-Удэ</button>
+        <button type="button" data-filter="china" aria-pressed="false">В Маньчжурии</button>
+        <button type="button" data-filter="road" aria-pressed="false">В пути</button>
+        <button type="button" data-filter="request" aria-pressed="false">Под заказ</button>
+      </div>
+      <p class="stock-note">Примеры автомобилей. Наличие и цены требуют подтверждения.</p>
+      <div class="cars" aria-label="Автомобили" role="region" tabindex="0">
+          <article class="car" data-status="china">
+            <div class="photo">Фото<span class="location">В Маньчжурии</span></div>
+            <h3>Toyota Levin Sport</h3>
+            <p>[Год], [пробег] км</p>
+            <p>[Состояние]</p>
+            <p class="price"><strong>[Цена] ₽</strong> <span class="city-price">до вашего города</span></p>
+            <details><summary>Что входит</summary><p>[Расходы, включённые в цену]</p></details>
+            <a href="#quote" class="btn outline" data-car="Toyota Levin Sport">Рассчитать с доставкой</a>
+          </article>
+          <article class="car" data-status="salon">
+            <div class="photo">Фото<span class="location">В салоне в Улан-Удэ</span></div>
+            <h3>[Марка и модель]</h3>
+            <p>[Год], [пробег] км</p>
+            <p>[Состояние]</p>
+            <p class="price"><strong>[Цена] ₽</strong> <span class="city-price">до вашего города</span></p>
+            <details><summary>Что входит</summary><p>[Расходы, включённые в цену]</p></details>
+            <a href="#quote" class="btn outline" data-car="">Рассчитать с доставкой</a>
+          </article>
+          <article class="car" data-status="road">
+            <div class="photo">Фото<span class="location">В пути</span></div>
+            <h3>[Марка и модель]</h3>
+            <p>[Год], [пробег] км</p>
+            <p>[Состояние], [где находится]</p>
+            <p class="price"><strong>[Цена] ₽</strong> <span class="city-price">до вашего города</span></p>
+            <details><summary>Что входит</summary><p>[Расходы, включённые в цену]</p></details>
+            <a href="#quote" class="btn outline" data-car="">Рассчитать с доставкой</a>
+          </article>
+          <article class="car" data-status="request">
+            <div class="photo">Фото<span class="location">Под заказ</span></div>
+            <h3>[Марка и модель]</h3>
+            <p>[Год], [пробег] км</p>
+            <p>[Состояние], [где находится]</p>
+            <p class="price"><strong>[Цена] ₽</strong> <span class="city-price">до вашего города</span></p>
+            <details><summary>Что входит</summary><p>[Расходы, включённые в цену]</p></details>
+            <a href="#quote" class="btn outline" data-car="">Рассчитать с доставкой</a>
+          </article>
+      </div>
+    </section>
+    <section id="order" class="tinted">
+      <div class="wrap block">
+        <h2>Как заказать автомобиль</h2>
+        <!-- TODO Согласовать порядок сделки и сроки. -->
+        <ol class="steps">
+            <li><h3>Заявка</h3><p>Укажите город и оставьте контакт. Можно приложить ссылку на объявление.</p><span>[Срок этапа]</span></li>
+            <li><h3>Подбор</h3><p>Обсудим состояние, комплектацию и цену с доставкой.</p><span>[Срок этапа]</span></li>
+            <li><h3>Покупка</h3><p>Согласуем договор и порядок оплаты. Оформим автомобиль на таможне.</p><span>[Срок этапа]</span></li>
+            <li><h3>Выдача</h3><p>Вы получите машину в салоне или в своём городе.</p><span>[Срок этапа]</span></li>
+        </ol>
+      </div>
+    </section>
+    <section class="wrap block split" id="price">
+      <!-- TODO Утвердить состав расходов, этапы оплаты и договор. -->
+      <div>
+        <h2>Из чего складывается цена</h2>
+        <p class="lead">Стоимость доставки зависит от того, где сейчас машина и где вы её заберёте.</p>
+        <a href="#quote" class="btn primary">Получить расчёт</a>
+      </div>
+      <div>
+        <dl class="bill">
+          <div><dt>Автомобиль</dt><dd>[сумма] ₽</dd></div>
+          <div><dt>Доставка</dt><dd>[сумма] ₽</dd></div>
+          <div><dt>Таможенное оформление</dt><dd>[сумма] ₽</dd></div>
+          <div><dt>Услуги LU Motors</dt><dd>[сумма] ₽</dd></div>
+          <div><dt>Итого с доставкой</dt><dd>[сумма] ₽</dd></div>
+        </dl>
+        <details><summary>Этапы оплаты и договор</summary><p>[График платежей, получатели, условия и образец договора]</p></details>
+      </div>
+    </section>
+    <section class="tinted" id="delivery">
+      <div class="wrap block">
+        <div class="section-top">
+          <h2>Выдачи и отзывы</h2>
+          <!-- TODO Заменить ссылки на страницы с отзывами и добавить согласованные материалы. -->
+          <div class="review-links">
+            <a href="#">Instagram</a>
+            <a href="#">Telegram</a>
+          </div>
+        </div>
+        <!-- TODO Добавить реальные выдачи и разрешённые отзывы, открыть заполненные строки. -->
+        <div class="cases">
+          <article class="case">
+            <div class="photo">Фото</div>
+            <div>
+              <h3>[Модель], [город выдачи]</h3>
+              <p>[Срок доставки], [итоговая цена] ₽</p>
+              <p>[Отзыв покупателя]</p>
+              <p>[Источник], [дата], [оценка]</p>
+            </div>
+          </article>
+          <article class="case" hidden>
+            <div class="photo">Фото</div>
+            <div>
+              <h3>[Модель], [город выдачи]</h3>
+              <p>[Срок доставки], [итоговая цена] ₽</p>
+              <p>[Отзыв покупателя]</p>
+              <p>[Источник], [дата], [оценка]</p>
+            </div>
+          </article>
+          <article class="case" hidden>
+            <div class="photo">Фото</div>
+            <div>
+              <h3>[Модель], [город выдачи]</h3>
+              <p>[Срок доставки], [итоговая цена] ₽</p>
+              <p>[Отзыв покупателя]</p>
+              <p>[Источник], [дата], [оценка]</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap block" id="cities">
+      <h2>Доставка в ваш город</h2>
+      <p class="lead">Выберите город для заявки</p>
+      <div class="tiles">
+        <a href="#quote" data-city="Улан-Удэ">Улан-Удэ</a>
+        <a href="#quote" data-city="Иркутск">Иркутск</a>
+        <a href="#quote" data-city="Москва">Москва</a>
+        <a href="#quote" data-city="">Другой город</a>
+      </div>
+    </section>
+    <section class="wrap" id="services">
+      <h2>Запчасти, тюнинг и спецтехника</h2>
+      <p class="lead">По ссылке откроется чат в Telegram</p>
+      <!-- TODO После запуска страниц заменить ссылки на Telegram. -->
+      <div class="tiles">
+            <a href="#">Спецтехника</a>
+            <a href="#">Запчасти</a>
+            <a href="#">Тюнинг</a>
+            <a href="#">Русификация</a>
+      </div>
+    </section>
+    <section class="wrap block split" id="faq">
+      <h2>Вопросы о покупке</h2>
+      <!-- TODO Согласовать условия оплаты. -->
+      <div class="faq">
+          <details><summary>Где можно посмотреть машину?</summary><p>В каталоге выберите «В салоне в Улан-Удэ». Перед поездкой уточните у менеджера, доступна ли машина для осмотра.</p></details>
+          <details><summary>Можно отправить ссылку на объявление?</summary><p>Да. Укажите город и вставьте ссылку в поле «Модель или ссылка».</p></details>
+          <details><summary>Что значит «В Маньчжурии»?</summary><p>Машина находится в Китае. Уточните у менеджера, доступна ли она для покупки и когда её можно отправить.</p></details>
+          <details><summary>Сколько займёт доставка?</summary><p>Менеджер уточнит срок по маршруту с учётом таможенного оформления.</p></details>
+          <details><summary>Можно оставить заявку без модели?</summary><p>Да. Оставьте поле модели пустым и выберите, как с вами связаться. Менеджер уточнит, какую машину вы ищете.</p></details>
+          <details><summary>Кто занимается таможенным оформлением?</summary><p>LU Motors занимается таможенным оформлением. Список документов для вашего автомобиля уточните у менеджера.</p></details>
+          <details><summary>Как узнать статус заказа?</summary><p>Нажмите «Статус заказа» вверху страницы. В чате Telegram укажите номер заказа.</p></details>
+      </div>
+    </section>
+    <section id="contacts" class="tinted">
+      <div class="wrap block split">
+        <div>
+          <h2>Связаться с LU Motors</h2>
+          <p class="lead">Уточните цену до вашего города или договоритесь об осмотре в салоне.</p>
+          <a class="btn primary" href="#quote">Получить расчёт</a>
+          <!-- TODO Подтвердить телефон, Telegram и адрес. -->
+          <p class="pending">[Телефон, Telegram и адрес требуют подтверждения]</p>
+          <address>
+            <a href="tel:+70000000000">+7 000 000-00-00</a>
+            <a href="#">Написать в Telegram</a>
+          </address>
+        </div>
+        <div>
+          <h3>Как найти салон в Улан-Удэ</h3>
+          <!-- TODO Добавить точный адрес, часы, карту и прямой маршрут после подтверждения. -->
+          <p class="hours">[Адрес салона] <br>[График работы]</p>
+          <div class="map">
+            <p>[Карта проезда]</p>
+            <a class="btn light" href="#" >Запросить адрес в Telegram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <!-- TODO Юридические данные, контакты, согласие и политика. -->
+    <div class="foot">
+      <a class="brand" href="#content"><img src="lu.png" loading="lazy" alt="" width="44" height="28">LU motors</a>
+      <p>[Юрлицо] <br>ИНН [номер], ОГРН [номер]</p>
+      <p>Улан-Удэ, [адрес салона]</p>
+      <a href="#">Канал в Telegram</a>
+    </div>
+    <details id="policy">
+      <summary>Политика обработки персональных данных</summary>
+      <p>[Политика обработки персональных данных по 152-ФЗ]</p><p>[Текст согласия на обработку персональных данных]</p>
+    </details>
+  </footer>
+  </div>
+  <div class="dock" role="group" aria-label="Быстрая связь">
+    <a href="tel:+70000000000">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h2l2 5-2.5 2.2a15 15 0 0 0 6.3 6.3L16 14l5 2v3c0 1-1 2-2 2A18 18 0 0 1 3 5c0-1 1-2 3-2Z"/></svg>Позвонить
+    </a>
+    <a href="#" data-chat>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m2 10 20-8-5 20-7-7 6-7-9 5z"/></svg>Telegram
+    </a>
+    <a class="btn primary" href="#quote" aria-label="Получить расчёт под заказ">Получить расчёт</a>
+  </div>
+</body>
+</html>

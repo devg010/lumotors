@@ -1,0 +1,29 @@
+:root {
+  --font-body: "Manrope", Arial, sans-serif;
+  --font-display: var(--font-body);
+  --paper: #fefeff;
+  --wash: #f3f5fa;
+  --ink: #141934;
+  --logo: #231b48;
+  --muted: #475069;
+  --quiet: #525c73;
+  --border: #788198;
+  --line: #dce0ed;
+  --frame: #ebedf3;
+  --accent: #503ed7;
+  --active: #3825af;
+  --tint: #efedff;
+  --shadow: rgb(20 28 41 / 10%);
+  --error: #b01c33;
+  --radius: 10px;
+  --gap: 24px;
+  --header: 68px;
+  --edge: clamp(12px,4.9vw,94px);
+  --max: 1376px;
+}
+@media (min-width:768px) {
+  :root {--header:84px; --edge:4%}
+}
+@media (min-width:1280px) {
+  :root {--edge:5%}
+}
